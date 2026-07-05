@@ -10,7 +10,6 @@ Desarrolladora Full Stack enfocada en la creación de aplicaciones web con Pytho
 
 ### Frontend
 
-HTML • CSS • JavaScript • Bootstrap
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" alt="HTML" />
@@ -21,7 +20,6 @@ HTML • CSS • JavaScript • Bootstrap
 
 ### Backend
 
-Python • Django
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" alt="Python" />
@@ -30,7 +28,6 @@ Python • Django
 
 ### Bases de datos
 
-PostgreSQL • SQLite
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" alt="PostgreSQL" />
@@ -39,7 +36,6 @@ PostgreSQL • SQLite
 
 ### Herramientas
 
-Git • GitHub • Linux • VS Code
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" alt="Git" />
